@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Build folders
+.dist/
+
+# Upload folder (optional: contains user files)
+uploads/
+
+# Secrets file
+config.py
+
+# Environment files
+.env
+.env.local
+
+# Streamlit cache
+.streamlit/
